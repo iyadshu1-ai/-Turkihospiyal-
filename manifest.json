@@ -1,0 +1,19 @@
+{
+  "name": "المركز التركي للجراحات التخصصية",
+  "short_name": "المركز التركي",
+  "description": "منصة المواعيد والخدمات الطبية - عيادة الدكتور مصطفى السويطي",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#052c33",
+  "theme_color": "#0a5c5a",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
