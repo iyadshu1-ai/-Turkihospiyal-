@@ -106,3 +106,117 @@
 </script>
 </body>
 </html>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>المركز التركي للجراحات التخصصية | د. مصطفى السويطي</title>
+  <meta name="theme-color" content="#095252">
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="manifest" href="manifest.json">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0;font-family:'Tajawal',sans-serif}
+    body{background:#eef4f5;color:#0b1f24;display:flex;justify-content:center;padding:0 0 80px}
+    .app{width:100%;max-width:480px;min-height:100vh;background:#f7fbfb;box-shadow:0 12px 40px rgba(6,57,64,.14)}
+    .hero{background:linear-gradient(155deg,#052c33,#095252 60%,#0f766e);color:#fff;padding:24px 18px 34px;border-radius:0 0 32px 32px;display:flex;gap:14px;align-items:center}
+    .avatar{width:88px;height:88px;border-radius:22px;overflow:hidden;border:2px solid #fde68a;background:#0b3d42;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:2rem}
+    .avatar img{width:100%;height:100%;object-fit:cover}
+    .hero h1{font-size:1.25rem;font-weight:900;line-height:1.3}
+    .hero .doc{font-size:1rem;color:#fde68a;margin-top:4px;font-weight:800}
+    .hero .addr{font-size:.88rem;color:#d1fae5;margin-top:3px;font-weight:600}
+    .actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:-18px 14px 14px}
+    .btn{display:flex;align-items:center;justify-content:center;gap:6px;padding:12px;border-radius:14px;border:0;font-weight:800;font-size:.95rem;text-decoration:none;cursor:pointer;color:#fff}
+    .call{background:#dc2626}.book{background:#0f766e}
+    .card{background:#fff;margin:0 14px 12px;padding:15px;border-radius:18px;border:1px solid rgba(10,92,90,.12);box-shadow:0 6px 18px rgba(6,57,64,.06)}
+    .card h2{font-size:1.08rem;color:#063940;margin-bottom:8px;font-weight:900}
+    .row{display:flex;justify-content:space-between;gap:8px;margin-bottom:6px;font-size:.94rem}
+    label{display:block;font-weight:800;font-size:.9rem;margin:8px 0 4px;color:#063940}
+    input,select{width:100%;padding:11px;border-radius:12px;border:1px solid #cbd5e1;font-size:.95rem;background:#f8fafc}
+    .submit{width:100%;margin-top:12px;padding:12px;border:0;border-radius:14px;background:#095252;color:#fff;font-weight:800;font-size:1rem;cursor:pointer}
+    .appt{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-top:1px dashed #cbd5e1;font-size:.9rem}
+    .del{background:#fee2e2;color:#b91c1c;border:0;padding:5px 10px;border-radius:8px;font-weight:800;cursor:pointer}
+    .exp{background:#e0f2fe;color:#0369a1;border:0;padding:6px 10px;border-radius:8px;font-weight:800;cursor:pointer;font-size:.82rem}
+  </style>
+</head>
+<body>
+<div class="app">
+  <header class="hero">
+    <div class="avatar">
+      <img src="icon.png" alt="د. مصطفى السويطي" onerror="this.style.display='none';this.parentElement.textContent='🩺'">
+    </div>
+    <div>
+      <h1>المركز التركي للجراحات التخصصية</h1>
+      <div class="doc">د. مصطفى السويطي</div>
+      <div class="addr">دورا — شارع البنوك، مقابل بنك فلسطين</div>
+    </div>
+  </header>
+
+  <div class="actions">
+    <button class="btn book" onclick="document.getElementById('name').focus()">📅 حجز موعد</button>
+    <a class="btn call" href="tel:0592590500">📞 0592590500</a>
+  </div>
+
+  <div class="card">
+    <h2>بيانات المركز والدوام</h2>
+    <div class="row"><span>المركز:</span><strong>المركز التركي للجراحات التخصصية</strong></div>
+    <div class="row"><span>الطبيب:</span><strong>د. مصطفى السويطي</strong></div>
+    <div class="row"><span>العنوان:</span><strong>دورا — شارع البنوك، مقابل بنك فلسطين</strong></div>
+    <div class="row"><span>الهاتف:</span><strong>0592590500</strong></div>
+    <div class="row"><span>يومياً:</span><strong>03:00 - 10:00 مساءً</strong></div>
+    <div class="row"><span>السبت:</span><strong>08:00 - 10:00 مساءً</strong></div>
+  </div>
+
+  <div class="card">
+    <h2>حجز موعد</h2>
+    <form id="f">
+      <label>اسم المريض</label>
+      <input id="name" required placeholder="الاسم الكامل">
+      <label>الخدمة</label>
+      <select id="srv">
+        <option>الجراحة العامة</option>
+        <option>الجراحة التجميلية</option>
+        <option>عمليات التنظير</option>
+      </select>
+      <label>التاريخ</label>
+      <input id="dt" type="date" required>
+      <button class="submit" type="submit">حفظ الموعد</button>
+    </form>
+  </div>
+
+  <div class="card">
+    <div class="row" style="align-items:center">
+      <h2 style="margin:0">المواعيد (<span id="cnt">0</span>)</h2>
+      <button class="exp" type="button" onclick="expCSV()">تصدير CSV</button>
+    </div>
+    <div id="list"></div>
+  </div>
+</div>
+<script>
+  const key='turki_appts_v1';
+  let appts=JSON.parse(localStorage.getItem(key)||'[]');
+  const dt=document.getElementById('dt'); dt.value=new Date().toISOString().slice(0,10);
+  function render(){
+    document.getElementById('cnt').textContent=appts.length;
+    document.getElementById('list').innerHTML=appts.length?appts.map((a,i)=>`<div class="appt"><div><b>${a.srv}</b> — ${a.name}<br><small>${a.dt}</small></div><button class="del" onclick="delA(${i})">حذف</button></div>`).join(''):'<p style="color:#64748b;margin-top:8px">لا توجد مواعيد بعد.</p>';
+  }
+  function delA(i){appts.splice(i,1);localStorage.setItem(key,JSON.stringify(appts));render();}
+  function expCSV(){
+    if(!appts.length)return;
+    const csv='\uFEFFالاسم,الخدمة,التاريخ\n'+appts.map(a=>`"${a.name}","${a.srv}","${a.dt}"`).join('\n');
+    const u=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8;'}));
+    const el=document.createElement('a');el.href=u;el.download='appointments.csv';el.click();
+  }
+  document.getElementById('f').onsubmit=e=>{
+    e.preventDefault();
+    appts.unshift({name:name.value.trim(),srv:srv.value,dt:dt.value});
+    localStorage.setItem(key,JSON.stringify(appts));
+    e.target.reset();dt.value=new Date().toISOString().slice(0,10);render();
+  };
+  render();
+</script>
+</body>
+</html>
+
