@@ -1,0 +1,11 @@
+{
+  "name": "المركز التركي للجراحات التخصصية",
+  "short_name": "المركز التركي",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#052c33",
+  "theme_color": "#095252",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]
+}
